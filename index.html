@@ -279,9 +279,9 @@
             <button class="active" data-category="all">همه</button>
             <button data-category="hot">☕ نوشیدنی‌های گرم</button>
             <button data-category="cold">🧊 نوشیدنی‌های سرد</button>
-            <button data-category="tea">🍵 دمنوش</button>
-            <button data-category="mocktail">🍹 ماکتیل</button>
-            <button data-category="cake">🍰 کیک</button>
+            <button data-category="tea">🍵 چای و دمنوش</button>
+            <button data-category="shake">🥤 شیک‌ها</button>
+            <button data-category="cake">🍰 کیک و دسر</button>
         </div>
 
         <!-- ====== لیست منو ====== -->
@@ -310,49 +310,70 @@
         // ============================================================
         //  داده‌های منو
         // ============================================================
-        const menuData = {
-            hot: [
-                { name: "اسپرسو", price: "145", desc: "50/50 ، شکلات" },
-                { name: "امریکن", price: "160", desc: "اسپرسو + آب" },
-                { name: "کاپوچینو", price: "210", desc: "اسپرسو + شیر + فوم" },
-                { name: "لاته", price: "220", desc: "اسپرسو + شیر" },
-                { name: "لاته سیروپ", price: "250", desc: "اسپرسو + شیر + سیروپ" },
-                { name: "لاته نارگیل", price: "265", desc: "اسپرسو + شیرنارگیل + سیروپ" },
-                { name: "موکا", price: "295", desc: "اسپرسو + شیر + سس شکلات + شکر" },
-                { name: "موکا نارگیل", price: "300", desc: "اسپرسو + شیرنارگیل + سس شکلات + شکر" },
-                { name: "موکا‌مشهدی", price: "345", desc: "اسپرسو + شیر + سس شکلات + شکر + خامه" },
-				{ name: "هات چاکلت", price: "280", desc: "شیر + خامه + پودرچاکلت + شکر" },
-                { name: "شیرکاکائو", price: "195", desc: "شیر + کاکائو + شکر" },
-                { name: "سیروپ", price: "30", desc: "" },
-            ],
-            cold: [
-                { name: "آیس اسپرسو", price: "145", desc: "50/50 ، شکلات ، یخ" },
-                { name: "آیس امریکن", price: "160", desc: "اسپرسو + آب + یخ" },
-                { name: "آیس لاته", price: "220", desc: "اسپرسو + شیر + یخ" },
-                { name: "آیس لاته سیروپ", price: "250", desc: "اسپرسو + شیر + یخ + سیروپ" },
-                { name: "موکا فراپه", price: "320", desc: "" },
-                { name: "آفوگاتو", price: "0", desc: "اسپرسو + بستنی" },
-                { name: "تونیک", price: "190", desc: "اسپرسو +آب گازدار" },
-                { name: "انرژی‌زا", price: "120", desc: "" },
-                { name: "آب معدنی", price: "20", desc: "" },
-            ],
-            tea: [
-                { name: "چای کلاسیک", price: "115", desc: "" },
-                { name: "چای مراکش", price: "135", desc: "" },
-                { name: "چای ماسالا", price: "235", desc: "" },
-                { name: "دمنوش لیمو عسل آویشن", price: "160", desc: "" },
-                { name: "دمنوش به‌لیمو", price: "125", desc: "" },
-                { name: "دمنوش گل گاوزبان", price: "125", desc: "" },
-                { name: "دمنوش آویشن", price: "125", desc: "" },
-            ],
-            mocktail: [
-                { name: "موهیتو", price: "0", desc: "نعناع تازه، لیمو و یخ" },
-                { name: "لیموناد", price: "0", desc: "" },
-            ],
-            cake: [
-                { name: "اشترودل رضوی", price: "210", desc: "گوشت و مرغ" },
-            ],
-        };
+		const menuData = {
+			hot: [
+				{ name: "اسپرسو", price: "155" },
+				{ name: "آمریکانو", price: "167" },
+				{ name: "کورتادو", price: "167" },
+				{ name: "کاپوچینو", price: "217" },
+				{ name: "نسکافه", price: "223" },
+				{ name: "لاته", price: "253" },
+				{ name: "لاته نارگیل", price: "267" },
+				{ name: "لاته سیروپ", price: "293" },
+				{ name: "موکا", price: "297" },
+				{ name: "موکا مشهدی", price: "365" },
+				{ name: "قهوه ترک", price: "223" },
+				{ name: "هات چاکلت", price: "277" },
+				{ name: "شیر کاکائو", price: "193" },
+				{ name: "شیر عسل", price: "183" },
+				{ name: "ماچا لاته", price: "183" },
+				{ name: "ماچا نارگیل", price: "183" },
+			],
+			cold: [
+				{ name: "کلد برو", price: "170" },
+				{ name: "آیس اسپرسو", price: "165" },
+				{ name: "آیس آمریکانو", price: "177" },
+				{ name: "آیس لاته", price: "263" },
+				{ name: "آیس لاته نارگیل", price: "279" },
+				{ name: "آیس لاته سیروپ", price: "315" },
+				{ name: "موکا فراپه", price: "373" },
+				{ name: "چاکلت فراپه", price: "285" },
+				{ name: "آفوگاتو", price: "351" },
+				{ name: "لیموناد", price: "193" },
+				{ name: "موهیتو", price: "223" },
+				{ name: "رد موهیتو", price: "223" },
+				{ name: "بلو موهیتو", price: "223" },
+			],
+			tea: [
+				{ name: "چای کلاسیک", price: "115" },
+				{ name: "چای سیاه", price: "127" },
+				{ name: "چای مراکشی", price: "141" },
+				{ name: "ماسالا", price: "237" },
+				{ name: "دمنوش به لیمو", price: "167" },
+				{ name: "دمنوش لیمو عسل آویشن", price: "187" },
+				{ name: "دمنوش گل گاوزبان", price: "167" },
+				{ name: "دمنوش آویشن", price: "167" },
+				{ name: "دمنوش نعنا", price: "167" },
+				{ name: "دمنوش چای سبز", price: "167" },
+				{ name: "چای دارچین", price: "167" },
+				{ name: "نازخاتون", price: "187" },
+				{ name: "گیسو", price: "189" },
+				{ name: "سوسن", price: "191" },
+			],
+			shake: [
+				{ name: "شیک شکلات", price: "373" },
+				{ name: "شیک نوتلا", price: "397" },
+				{ name: "شیک قهوه", price: "383" },
+				{ name: "شیک موز", price: "387" },
+				{ name: "شیک توت فرنگی", price: "389" },
+				{ name: "شیک وانیل", price: "271" },
+			],
+			cake: [
+				{ name: "کوکی", price: "" },
+				{ name: "کیک شکلاتی", price: "" },
+				{ name: "تیرامیسو", price: "" },
+			],
+		};
 
         // ============================================================
         //  نمایش منو
@@ -372,13 +393,13 @@
                 title = 'همه آیتم‌ها';
             } else {
                 items = menuData[category] || [];
-                const categoryNames = {
-                    hot: '☕ نوشیدنی‌های گرم',
-                    cold: '🧊 نوشیدنی‌های سرد',
-                    tea: '🍵 دمنوش',
-                    mocktail: '🍹 ماکتیل',
-                    cake: '🍰 کیک',
-                };
+			const categoryNames = {
+				hot: '☕ نوشیدنی‌های گرم',
+				cold: '🧊 نوشیدنی‌های سرد',
+				tea: '🍵 چای و دمنوش',
+				shake: '🥤 شیک‌ها',
+				cake: '🍰 کیک و دسر',
+			};
                 title = categoryNames[category] || category;
             }
 
