@@ -85,20 +85,18 @@
 		
 		.categories button {
 			width: 100%;
-			padding: 11px 6px;
+			padding: 12px 8px;
 			border: 2px solid #d4b8a0;
 			background: white;
 			border-radius: 14px;
-			font-size: 13.5px;
+			font-size: 13.8px;
 			font-weight: 700;
 			cursor: pointer;
 			transition: 0.25s;
 			font-family: inherit;
 			color: #4d3223;
 			text-align: center;
-			white-space: nowrap;
-			overflow: hidden;
-			text-overflow: ellipsis;
+			line-height: 1.4;
 		}
 		
 		.categories button:hover {
@@ -111,28 +109,24 @@
 			border-color: #5a3e2b;
 		}
 		
-		/* موبایل خیلی کوچک */
-		@media (max-width: 380px) {
+		/* موبایل */
+		@media (max-width: 480px) {
 			.categories {
-				gap: 6px;
+				gap: 7px;
+				padding: 12px 0 16px;
 			}
 			.categories button {
-				padding: 10px 4px;
-				font-size: 12.5px;
-				border-radius: 12px;
+				padding: 11px 6px;
+				font-size: 13px;
+				border-radius: 13px;
 			}
 		}
 		
-		/* موبایل کمی جمع‌وجورتر */
-		@media (max-width: 480px) {
-			.categories {
-				gap: 8px;
-				padding: 14px 0 18px;
-			}
+		/* گوشی‌های خیلی کوچک */
+		@media (max-width: 360px) {
 			.categories button {
-				padding: 11px 8px;
-				font-size: 13.5px;
-				border-radius: 14px;
+				font-size: 12.2px;
+				padding: 10px 4px;
 			}
 		}
 
