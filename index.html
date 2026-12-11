@@ -85,18 +85,20 @@
 		
 		.categories button {
 			width: 100%;
-			padding: 12px 8px;
+			padding: 11px 6px;
 			border: 2px solid #d4b8a0;
 			background: white;
 			border-radius: 14px;
-			font-size: 13.8px;
+			font-size: 13.5px;
 			font-weight: 700;
 			cursor: pointer;
 			transition: 0.25s;
 			font-family: inherit;
 			color: #4d3223;
 			text-align: center;
-			line-height: 1.4;
+			white-space: nowrap;
+			overflow: hidden;
+			text-overflow: ellipsis;
 		}
 		
 		.categories button:hover {
@@ -109,24 +111,28 @@
 			border-color: #5a3e2b;
 		}
 		
-		/* موبایل */
-		@media (max-width: 480px) {
+		/* موبایل خیلی کوچک */
+		@media (max-width: 380px) {
 			.categories {
-				gap: 7px;
-				padding: 12px 0 16px;
+				gap: 6px;
 			}
 			.categories button {
-				padding: 11px 6px;
-				font-size: 13px;
-				border-radius: 13px;
+				padding: 10px 4px;
+				font-size: 12.5px;
+				border-radius: 12px;
 			}
 		}
 		
-		/* گوشی‌های خیلی کوچک */
-		@media (max-width: 360px) {
+		/* موبایل کمی جمع‌وجورتر */
+		@media (max-width: 480px) {
+			.categories {
+				gap: 8px;
+				padding: 14px 0 18px;
+			}
 			.categories button {
-				font-size: 12.2px;
-				padding: 10px 4px;
+				padding: 11px 8px;
+				font-size: 13.5px;
+				border-radius: 14px;
 			}
 		}
 
@@ -300,8 +306,8 @@
         <!-- ====== دکمه‌های دسته‌بندی ====== -->
         <div class="categories">
             <button class="active" data-category="all">همه</button>
-            <button data-category="hot">☕ نوشیدنی‌های گرم</button>
-            <button data-category="cold">🧊 نوشیدنی‌های سرد</button>
+            <button data-category="hot">☕ نوشیدنی گرم</button>
+            <button data-category="cold">🧊 نوشیدنی سرد</button>
             <button data-category="tea">🍵 چای و دمنوش</button>
             <button data-category="shake">🥤 شیک‌ها</button>
             <button data-category="cake">🍰 کیک و دسر</button>
