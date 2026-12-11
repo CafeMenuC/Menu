@@ -73,44 +73,58 @@
         }
 
         /* ====== دکمه‌های دسته‌بندی ====== */
-        .categories {
-            display: flex;
-            gap: 10px;
-            padding: 15px 0 20px;
-            flex-wrap: wrap;
-            justify-content: center;
-            border-bottom: 2px dashed #dccfc4;
-            margin-bottom: 20px;
-        }
-
-        .categories button {
-            padding: 10px 22px;
-            border: 2px solid #d4b8a0;
-            background: white;
-            border-radius: 30px;
-            font-size: 16px;
-            font-weight: 700;
-            cursor: pointer;
-            transition: 0.3s;
-            font-family: inherit;
-            color: #4d3223;
-        }
-
-        .categories button:hover {
-            background: #f3ede8;
-            transform: scale(1.02);
-        }
-
-        .categories button.active {
-            background: #5a3e2b;
-            color: white;
-            border-color: #5a3e2b;
-        }
+		.categories {
+			display: grid;
+			grid-template-columns: repeat(2, 1fr);
+			gap: 10px;
+			padding: 16px 0 20px;
+			border-bottom: 2px dashed #dccfc4;
+			margin-bottom: 20px;
+		}
+		
+		.categories button {
+			padding: 12px 10px;
+			border: 2px solid #d4b8a0;
+			background: white;
+			border-radius: 16px;
+			font-size: 14px;
+			font-weight: 700;
+			cursor: pointer;
+			transition: 0.25s;
+			font-family: inherit;
+			color: #4d3223;
+			text-align: center;
+			white-space: nowrap;
+		}
+		
+		.categories button:hover {
+			background: #f3ede8;
+			transform: scale(1.02);
+		}
+		
+		.categories button.active {
+			background: #5a3e2b;
+			color: white;
+			border-color: #5a3e2b;
+		}
+		
+		/* موبایل کمی جمع‌وجورتر */
+		@media (max-width: 480px) {
+			.categories {
+				gap: 8px;
+				padding: 14px 0 18px;
+			}
+			.categories button {
+				padding: 11px 8px;
+				font-size: 13.5px;
+				border-radius: 14px;
+			}
+		}
 
         /* ====== لیست آیتم‌ها ====== */
-        #menu-list {
-            min-height: 200px;
-        }
+		#menu-list {
+			min-height: 420px;          /* ارتفاع ثابت تا کارت کوچک نشه */
+		}
 
         .category-title {
             font-size: 22px;
